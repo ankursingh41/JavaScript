@@ -31,7 +31,6 @@ const higherOrder = n =>{
 higherOrder(2)(3)(4); // 9
 console.log(higherOrder(2)(3)(4)); // 9
 
-
 const myNums = [1, 2, 3, 4, 5];
 
 const sumArray = arr =>{
