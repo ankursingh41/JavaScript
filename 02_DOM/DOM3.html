@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Part 3</title>
+</head>
+<body>
+    <!-- Normal HTML -->
+    <h1>Hello Bhailog Kya halchal Maje me</h1>
+    <p id="js"></p>
+    <button onclick="hey()" id="jss"> Click Me </button>
+
+    <!-- JavaScript --> 
+    <script>
+        document.addEventListener("click", hello);  // event listener ---> click, dblclick, mouseover, mouseout, mousemove, keypress, keydown, keyup
+        function hello(){
+            document.getElementById("js").innerText = "Hello Ankur Here";
+        }
+        function hey(){
+            document.getElementById("jss").innerText = "Welcome to the World of Technology";
+            document.getElementById("jss").style.color = "red";
+            document.getElementById("jss").style.backgroundColor = "black";
+            document.getElementById("jss").style.padding = "16px";
+            document.getElementById("jss").style.border = "2px, solid blue";
+        }
+    </script>
+</body>
+</html>

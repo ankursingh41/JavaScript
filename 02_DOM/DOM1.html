@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Part 1</title>
+</head>
+<body>
+    <!-- ID -->
+     <p id="one"><span>Hello</span>Namaste</p>
+     <!-- Class -->
+      <ul>
+        <li class="tech">One</li>      
+        <li class="tech">Two</li>
+        <li class="tech">Three</li>
+      </ul>
+      <h4>Hey</h4>
+      <h4>Namaste</h4>
+      <h4>Hola </h4>
+      <!-- Query Selector -->
+      <h2>Hello</h2>
+      <h2 class="classs">Hola</h2>
+      <h2 id="ids">Hey</h2>
+
+    <script>
+        // ID Selector
+        let p = document.getElementById("one");
+        console.log(p);
+        console.log(p.innerText);    
+        console.log(p.innerHTML);
+        console.log(p.outerHTML);
+        p.style.color = "red";
+        p.style.backgroundColor = "yellow";
+
+        // Class Selector
+        let q = document.getElementsByClassName("tech");
+        console.log(q);
+        for(let i = 0; i < q.length; i++) {
+            q[i].style.fontWeight = "bold";
+            q[i].style.fontSize = "20px";  
+        }
+        q[1].innerText = "Nodejs"
+
+        // TagName
+        let r = document.getElementsByTagName("h4");
+        console.log(r[1].innerHTML);
+        r[2].innerText = "Hello PW Skills";
+        r[2].style.color = "red";
+
+        // Query Selector
+        let s = document.querySelector(".classs"); // document.querySelector("#ids");
+        console.log(s);
+
+        // s.className = "hello";
+        // s.classList = "hello helo hola";
+        s.setAttribute("title","Ankur");
+    </script>
+</body>
+</html>
+

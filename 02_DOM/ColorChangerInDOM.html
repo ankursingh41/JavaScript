@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Color Changer</title>
+    <link rel="stylesheet" href="01_Style.css">
+</head>
+<body>
+    <h1>Color Changer</h1>
+    <button id="button">Press Me to Change Color</button>
+
+    <script>
+        const button = document.getElementById("button");
+        const randomColor = () => {
+            let val = "0123456789ABCDEF";
+            let cons = "#";
+            for (let i = 0; i < 6; i++) {
+                cons = cons + val[Math.floor(Math.random() * 16)];
+            }
+            return cons;
+        }
+        
+        console.log(randomColor());
+
+        function changeRandomColor(){
+            document.body.style.backgroundColor = randomColor();
+        }
+        button.addEventListener("click", changeRandomColor);
+    </script>
+    
+</body>
+</html>
